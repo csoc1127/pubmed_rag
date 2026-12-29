@@ -1,0 +1,7 @@
+.venv/
+*.xml
+*.xml.gz
+chroma_db/
+__pycache__/
+.ipynb_checkpoints/
+*.env
